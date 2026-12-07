@@ -1,3 +1,2 @@
-Hello 
-this is evening batch
-welcome all
+hello all
+this is poll scm
